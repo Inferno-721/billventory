@@ -48,7 +48,7 @@ export const InvoiceForm: React.FC<InvoiceFormProps> = ({ onSave, onCancel, init
         const base64Data = base64String.split(',')[1];
 
         try {
-          const analysis = await analyzeInvoiceImage(base64Data);
+          const analysis = await analyzeInvoiceImage(base64Data, file.type || "image/jpeg");
 
           setPartyName(analysis.vendorName || '');
           setInvoiceNumber(analysis.invoiceNumber || '');
