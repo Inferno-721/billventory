@@ -5,9 +5,10 @@ Smart business billing and inventory management app with AI integration.
 ## Setup
 
 1.  Run `npm install` to install dependencies.
-2.  Create a `.env` file in the root directory and add your Google Gemini API Key:
+2.  Copy `.env.example` to `.env` and fill in your Gemini API key and MongoDB URI:
     ```
-    API_KEY=AIzaSy...
+    API_KEY=your-gemini-api-key
+    MONGODB_URI=your-mongodb-connection-string
     ```
 3.  Run `npm run dev` to start the local development server.
 
