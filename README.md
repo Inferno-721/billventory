@@ -20,3 +20,8 @@ Smart business billing and inventory management app with AI integration.
     - Upload invoice images to auto-fill forms.
     - Chat assistant for business queries.
     - Monthly AI business reports.
+
+## Security note
+
+The Gemini API key is used only by the Express server (`server/ai.js`). The browser calls
+`/api/ai/*` and never sees the key. Run `npm test` for the AI route tests (no key or network needed).

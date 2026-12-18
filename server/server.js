@@ -4,6 +4,7 @@ import mongoose from 'mongoose';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import { Inventory, Transaction } from './models.js';
+import { createAiRouter } from './ai.js';
 
 dotenv.config();
 
@@ -11,6 +12,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 app.use(cors());
+app.use('/api/ai', createAiRouter());
 app.use(express.json());
 
 // MongoDB Connection
